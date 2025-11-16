@@ -1,0 +1,26 @@
+google-generativeai==0.8.3
+langchain-core
+langchain-google-genai==2.0.5
+langchain-community
+chromadb
+pypdf
+python-dotenv
+streamlit
+aiohttp
+dataclasses-json
+httpx-sse
+langchain-classic
+langsmith
+sqlalchemy
+requests
+httpx
+tenacity
+jsonpatch
+numpy
+pydantic
+pydantic-settings
+```
+
+**4. Crea un `.env.example`:**
+```
+GOOGLE_API_KEY=tu_api_key_aqui

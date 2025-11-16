@@ -1,0 +1,24 @@
+# Entornos virtuales
+venv/
+env/
+
+# Archivos de configuración con secrets
+.env
+
+# Base de datos vectorial (se regenera)
+chroma_db/
+
+# Documentos (pueden ser privados)
+documentos/*.pdf
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
